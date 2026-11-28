@@ -88,28 +88,33 @@ article {
     line-height: 1.5;
 }
 
-.aventura-galeria {
+.aventura {
     display: grid;
     grid-template-columns: repeat(5, 1fr);
     gap: 10px;
     padding: 8px 16px 16px;
 }
 
-.aventura-galeria figure {
+.aventura h2 {
+    grid-column: 1 / -1;
+    margin-bottom: 8px;
+}
+
+.aventura figure {
     margin: 0;
     display: flex;
     flex-direction: column;
     align-items: center;
 }
 
-.aventura-galeria img {
+.aventura img {
     width: 100%;
     aspect-ratio: 4 / 3;
     object-fit: cover;
     display: block;
 }
 
-.aventura-galeria figcaption {
+.aventura figcaption {
     margin-top: 6px;
     font-size: 0.85rem;
     text-align: center;
@@ -158,9 +163,11 @@ footer p {
     height: auto;
 }
 
-.hero h1 {
+.hero h1,
+.hero > h1 {
     position: absolute;
     top: 20px;
+    left: 0;
     width: 100%;
     padding: 16px;
     text-align: center;
