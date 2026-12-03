@@ -192,7 +192,7 @@ footer p {
     margin-left: 12px;
 }
 
-/* Estilo Fale Conosco conforme wireframe */
+/* Estilo Fale Conosco */
 .cabecalho-contato {
     text-align: center;
     margin: 16px auto 8px;
@@ -394,25 +394,5 @@ nav ul.navegacao a {
 }
 
 nav ul.navegacao a:hover {
-    opacity: 0.88;
-}
-
-/* Botón de envío en verde principal */
-.btn-contato {
-    margin-left: 130px;
-    width: calc(100% - 130px);
-    padding: 10px 14px;
-    font-family: var(--fonte-body);
-    font-size: 0.95rem;
-    font-weight: bold;
-    color: #ffffff;
-    background-color: var(--cor-primaria);
-    border: 1px solid var(--cor-primaria);
-    border-radius: 4px;
-    cursor: pointer;
-    transition: opacity 0.2s ease;
-}
-
-.btn-contato:hover {
     opacity: 0.88;
 }
