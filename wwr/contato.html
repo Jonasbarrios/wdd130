@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+      content="Entre em contato com a Rafting Corredeiras para tirar dúvidas, fazer reservas ou enviar sugestões sobre nossas expedições de rafting.">
+    <meta name="author" content="Jonás Rafael Barrios Buttó">
+    <title>Fale Conosco — Rafting Corredeiras</title>
+    <link rel="stylesheet" href="estilos/rafting.css">
+</head>
+
+<body>
+    <header>
+        <img src="imagens/z-wwr-blue.jpg" alt="Logotipo da Rafting Corredeiras">
+        <nav aria-label="Navegação principal">
+            <ul class="navegacao">
+                <li><a href="index.html">Página Inicial</a></li>
+                <li><a href="sobre.html">Sobre Nós</a></li>
+                <li><a href="passeios.html">Passeios</a></li>
+                <li><a href="contato.html">Fale Conosco</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="cabecalho-contato">
+            <h1>Rafting Corredeiras</h1>
+            <p>Av. das Corredeiras, 1250 — Centro</p>
+            <p>Juquitiba, São Paulo — 06950-000</p>
+            <p><a href="tel:+55*(11) 4681-0000">+55 (11) 4681-0000</a></p>
+            <p><a
+                  href="mailto:contato@raftingcorredeiras.com.br">contato@raftingcorredeiras.com.br</a>
+            </p>
+        </section>
+
+        <section class="mapa-e-formulario">
+            <div class="mapa-coluna">
+                <iframe
+                  src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3650.0!2d-47.06!3d-23.93!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMjPCsDU1JzQ4LjAiUyA0N8KwMDMnMzYuMCJX!5e0!3m2!1spt-BR!2sbr!4v1700000000000"
+                  width="360" height="300" allowfullscreen="" loading="lazy"
+                  referrerpolicy="no-referrer-when-downgrade"
+                  title="Mapa da localização da Rafting Corredeiras"></iframe>
+            </div>
+
+            <form class="form-contato" action="#" method="post">
+                <div class="linha-form">
+                    <label for="nome">Nome</label>
+                    <input type="text" id="nome" name="nome" required placeholder="Digite aqui">
+                </div>
+
+                <div class="linha-form">
+                    <label for="email">E-mail</label>
+                    <input type="email" id="email" name="email" required placeholder="Digite aqui">
+                </div>
+
+                <fieldset class="linha-radio">
+                    <legend>Propósito da Mensagem</legend>
+                    <div class="opcoes-radio">
+                        <label class="opcao-item" for="proposito-geral">
+                            <input type="radio" id="proposito-geral" name="proposito"
+                              value="duvida-geral" checked>
+                            Dúvida Geral
+                        </label>
+                        <label class="opcao-item" for="proposito-reserva">
+                            <input type="radio" id="proposito-reserva" name="proposito"
+                              value="pergunta-reserva">
+                            Pergunta sobre Reserva
+                        </label>
+                        <label class="opcao-item" for="proposito-sugestao">
+                            <input type="radio" id="proposito-sugestao" name="proposito"
+                              value="sugestao">
+                            Sugestão
+                        </label>
+                    </div>
+                </fieldset>
+
+                <div class="linha-form linha-mensagem">
+                    <label for="mensagem">Mensagem</label>
+                    <textarea id="mensagem" name="mensagem" rows="4" required
+                      placeholder="Digite aqui"></textarea>
+                </div>
+
+                <div class="linha-checkbox">
+                    <label class="opcao-item" for="newsletter">
+                        <input type="checkbox" id="newsletter" name="newsletter" value="sim">
+                        Por favor, me inscreva na newsletter mensal
+                    </label>
+                </div>
+
+                <button type="submit" class="btn-contato">Entrar em Contato!</button>
+            </form>
+        </section>
+
+        <section class="equipe-secao">
+            <h2>Estamos Aqui para Serví-lo</h2>
+            <div class="equipe-grid">
+                <figure>
+                    <img src="imagens/OIP (2).webp"
+                      alt="Foto de Lucas Almeida, Guia Chefe de Corredeiras">
+                    <figcaption>Lucas Almeida — Guia Chefe</figcaption>
+                </figure>
+                <figure>
+                    <img src="imagens/OIP.webp"
+                      alt="Foto de Mariana Costa, Coordenadora de Reservas">
+                    <figcaption>Mariana Costa — Reservas</figcaption>
+                </figure>
+                <figure>
+                    <img src="imagens/OIP (1).webp"
+                      alt="Foto de Rafael Mendes, Instrutor de Segurança">
+                    <figcaption>Rafael Mendes — Segurança Fluvial</figcaption>
+                </figure>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Rafting Corredeiras — Jonás Rafael Barrios Buttó</p>
+        <nav class="redes-sociais" aria-label="Redes sociais">
+            <a href="https://facebook.com">
+                <img src="imagens/facebook.png" alt="Ícone do Facebook">
+            </a>
+            <a href="https://linkedin.com">
+                <img src="imagens/social.png" alt="Ícone do LinkedIn">
+            </a>
+            <a href="https://instagram.com">
+                <img src="imagens/instagram.png" alt="Ícone do Instagram">
+            </a>
+        </nav>
+    </footer>
+</body>
+
+</html>

@@ -191,3 +191,220 @@ footer p {
     height: auto;
     margin-left: 12px;
 }
+
+/* Estilo Fale Conosco conforme wireframe */
+.cabecalho-contato {
+    text-align: center;
+    margin: 16px auto 8px;
+    padding: 8px 16px;
+}
+
+.cabecalho-contato h1 {
+    margin-bottom: 8px;
+}
+
+.cabecalho-contato p {
+    margin: 2px 0;
+    padding: 0;
+    line-height: 1.4;
+    font-weight: bold;
+    color: var(--cor-destaque1);
+}
+
+.cabecalho-contato a {
+    color: var(--cor-destaque1);
+    text-decoration: none;
+}
+
+.mapa-e-formulario {
+    display: grid;
+    grid-template-columns: 350px 1fr;
+    gap: 24px;
+    align-items: start;
+    padding: 12px 16px 20px;
+}
+
+.mapa-coluna iframe {
+    width: 100%;
+    height: 300px;
+    border: 1px solid var(--cor-destaque1);
+    display: block;
+}
+
+.form-contato {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.linha-form {
+    display: grid;
+    grid-template-columns: 120px 1fr;
+    align-items: center;
+    gap: 10px;
+}
+
+.linha-form label {
+    font-weight: bold;
+    font-size: 0.95rem;
+    color: var(--cor-destaque1);
+}
+
+.linha-form input[type="text"],
+.linha-form input[type="email"],
+.linha-form textarea {
+    width: 100%;
+    padding: 7px 10px;
+    font-family: var(--fonte-body);
+    font-size: 0.95rem;
+    color: var(--cor-destaque1);
+    background-color: #ffffff;
+    border: 1px solid #666666;
+}
+
+.linha-radio {
+    display: grid;
+    grid-template-columns: 120px 1fr;
+    align-items: center;
+    gap: 10px;
+    border: none;
+    padding: 0;
+    margin: 0;
+}
+
+.linha-radio legend {
+    float: left;
+    width: 120px;
+    font-weight: bold;
+    font-size: 0.95rem;
+    color: var(--cor-destaque1);
+    padding-right: 10px;
+}
+
+.opcoes-radio {
+    grid-column: 2;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.opcao-item {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 0.92rem;
+    color: var(--cor-destaque1);
+    cursor: pointer;
+}
+
+.linha-mensagem {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.linha-mensagem label {
+    grid-column: auto;
+}
+
+.linha-checkbox {
+    padding-left: 130px;
+}
+
+.btn-contato {
+    margin-left: 130px;
+    width: calc(100% - 130px);
+    padding: 8px 14px;
+    font-family: var(--fonte-body);
+    font-size: 0.95rem;
+    font-weight: bold;
+    color: var(--cor-destaque1);
+    background-color: #e2e2e2;
+    border: 1px solid #666666;
+    cursor: pointer;
+}
+
+.btn-contato:hover {
+    background-color: #d4d4d4;
+}
+
+.equipe-secao {
+    background-color: #f4f4f4;
+    border: 1px solid #cccccc;
+    padding: 16px;
+    margin: 16px;
+}
+
+.equipe-secao h2 {
+    margin-bottom: 14px;
+    color: var(--cor-destaque1);
+    font-family: var(--fonte-body);
+    font-size: 1.35rem;
+}
+
+.equipe-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
+    align-items: start;
+}
+
+.equipe-grid figure {
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.equipe-grid img {
+    width: 140px;
+    height: 110px;
+    object-fit: cover;
+    display: block;
+    background-color: #d9d9d9;
+}
+
+.equipe-grid figcaption {
+    margin-top: 8px;
+    font-size: 0.9rem;
+    font-weight: bold;
+    text-align: center;
+    color: var(--cor-destaque1);
+}
+
+/* Enlaces de navegación como botones verdes */
+nav ul.navegacao {
+    gap: 10px;
+}
+
+nav ul.navegacao a {
+    background-color: var(--cor-primaria);
+    color: #ffffff;
+    border-radius: 4px;
+    padding: 8px 12px;
+    transition: opacity 0.2s ease;
+}
+
+nav ul.navegacao a:hover {
+    opacity: 0.88;
+}
+
+/* Botón de envío en verde principal */
+.btn-contato {
+    margin-left: 130px;
+    width: calc(100% - 130px);
+    padding: 10px 14px;
+    font-family: var(--fonte-body);
+    font-size: 0.95rem;
+    font-weight: bold;
+    color: #ffffff;
+    background-color: var(--cor-primaria);
+    border: 1px solid var(--cor-primaria);
+    border-radius: 4px;
+    cursor: pointer;
+    transition: opacity 0.2s ease;
+}
+
+.btn-contato:hover {
+    opacity: 0.88;
+}
