@@ -314,18 +314,20 @@ footer p {
 .btn-contato {
     margin-left: 130px;
     width: calc(100% - 130px);
-    padding: 8px 14px;
+    padding: 10px 14px;
     font-family: var(--fonte-body);
     font-size: 0.95rem;
     font-weight: bold;
-    color: var(--cor-destaque1);
-    background-color: #e2e2e2;
-    border: 1px solid #666666;
+    color: #ffffff;
+    background-color: var(--cor-primaria);
+    border: 1px solid var(--cor-primaria);
+    border-radius: 4px;
     cursor: pointer;
+    transition: opacity 0.2s ease;
 }
 
 .btn-contato:hover {
-    background-color: #d4d4d4;
+    opacity: 0.88;
 }
 
 .equipe-secao {
